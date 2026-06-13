@@ -6,3 +6,4 @@ Features:
 - Add two numbers
 - Subtract two numbers
 - Multiply two numbers
+- Demonstrates Git branching and merging
